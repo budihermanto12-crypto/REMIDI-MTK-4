@@ -1,0 +1,11 @@
+PAKET ASET APLIKASI BELAJAR PECAHAN
+Letakkan file PNG dan MP3 dalam folder yang sama dengan index.html.
+
+Aset: bg_utama.png, maskot_login.png, icon_musik.png, btn_masuk.png,
+btn_perbaikan.png, icon_selamat.png, icon_remidial.png, piala_lulus.png,
+icon_semangat.png, backsound_ceria.mp3, sfx_klik.mp3, sfx_menang.mp3,
+sfx_peringatan.mp3.
+
+PENTING: logo_sekolah.png belum dibuat. Mohon gunakan/unggah logo resmi
+SD Negeri Minomartani 6 atau Kabupaten Sleman agar tidak memakai lambang tiruan.
+Audio adalah musik dan efek sintetis orisinal sederhana.
